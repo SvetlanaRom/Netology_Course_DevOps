@@ -25,11 +25,43 @@ checkov
 3. Изменения в ветку внесены  
    <img width="378" height="380" alt="image" src="https://github.com/user-attachments/assets/0d9965a8-f60f-4806-8507-58be3025e794" />
 
-4-5. Ошибка доступа к state
-     <img width="1396" height="278" alt="image" src="https://github.com/user-attachments/assets/16eccb75-01c8-42a3-abea-30de1973d808" />
+4-5. terraform console больше не делает блокировку state файла, так как работает только на чтение, поэтому блокировка state была достигнута другим путем.  
+     В одном окне терминала  
+     <img width="1154" height="428" alt="image" src="https://github.com/user-attachments/assets/ee2c85ee-539a-4658-9935-f4966747153d" />  
 
-6. 
+     В другом окне терминала  
+     <img width="1388" height="544" alt="image" src="https://github.com/user-attachments/assets/4d836032-ee44-4880-aa1e-1b7fd8de33bd" />  
+
+6. Принудительно разблокировала state  
+   <img width="1291" height="309" alt="image" src="https://github.com/user-attachments/assets/b81d3380-ebb6-49d3-b978-ec55f2b3e785" />  
+   <img width="1023" height="628" alt="image" src="https://github.com/user-attachments/assets/cc8571fe-c334-43aa-a895-34cbfd7012f6" />  
+   
 # Задание 3
+1. Создание новой ветки  
+   <img width="921" height="50" alt="image" src="https://github.com/user-attachments/assets/31d44938-a668-4af5-aa78-74a7e3752a5e" />
+
+2. tflint выдал следующие предупреждения: устаревший синтаксис интерполяции, не указаны версии для провайдеров. Для исправления указала версии    
+   <img width="1421" height="676" alt="image" src="https://github.com/user-attachments/assets/df0eadc5-bec2-437e-9656-ecd70803e30b" />  
+   <img width="483" height="259" alt="image" src="https://github.com/user-attachments/assets/aaa77c48-d981-482b-8aef-1eba1360fe4c" />  
+
+   Checkov.  
+   Несколько ошибок с типом: Ensure Terraform module sources use a tag with a version number/Ensure Terraform module sources use a commit hash. Для исправления указала hash    
+   <img width="1230" height="455" alt="image" src="https://github.com/user-attachments/assets/7dfd0915-7dcf-4802-b334-aabb64acf1b4" />
+   <img width="1332" height="100" alt="image" src="https://github.com/user-attachments/assets/458adf3d-a34d-441c-bb7e-220839f70c1e" />  
+
+   И одна ошибка с типом Ensure security group is assigned to database cluster (к кластеру базы данных MySQL в Yandex Cloud не привязана ни одна группа безопасности). Для испраления добавила группу безопасности.  
+   <img width="986" height="615" alt="image" src="https://github.com/user-attachments/assets/acc20975-bd7c-4dd0-97fe-65dfebc662be" />   
+   <img width="641" height="192" alt="image" src="https://github.com/user-attachments/assets/71c5d72d-65b1-4313-904a-af6489af7c47" />
+
+   commit  
+   <img width="943" height="54" alt="image" src="https://github.com/user-attachments/assets/bcc04777-a089-40c1-ad44-afa3c3145df2" />
+
+3-4. PR сделан  
+    <img width="1097" height="880" alt="image" src="https://github.com/user-attachments/assets/ab49cac1-95dc-481b-a883-42a3a5a7dfb1" />  
+
+5. Ссылка на PR: https://github.com/SvetlanaRom/terraform_hw/pull/2
+
+# Задание 4
 
 
 
