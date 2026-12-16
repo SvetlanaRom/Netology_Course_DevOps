@@ -62,6 +62,31 @@ checkov
 5. Ссылка на PR: https://github.com/SvetlanaRom/terraform_hw/pull/2
 
 # Задание 4
+Верные значения  
+<img width="1097" height="583" alt="image" src="https://github.com/user-attachments/assets/aedc5da3-2425-421d-82c3-98ef0ac588d3" />  
+<img width="844" height="236" alt="image" src="https://github.com/user-attachments/assets/669f91b9-42f2-434d-aa64-92579291d288" />  
+
+Неверные значения  
+<img width="1125" height="592" alt="image" src="https://github.com/user-attachments/assets/7ecbc5bf-2b4d-4444-b661-07c1b997d9e5" />  
+<img width="861" height="677" alt="image" src="https://github.com/user-attachments/assets/e94b881c-10c2-48cc-9a2f-f41277b9a5bc" />
+
+# Задание 5
+Верные значения  
+<img width="1332" height="782" alt="image" src="https://github.com/user-attachments/assets/1ceefcd0-a01a-460a-b833-30fcb3da24c1" />  
+<img width="842" height="208" alt="image" src="https://github.com/user-attachments/assets/3a2c540d-a8a5-4c88-881b-1765084a1e52" />  
+
+Неверные значения  
+<img width="1322" height="780" alt="image" src="https://github.com/user-attachments/assets/8ace24d5-80ca-439b-951d-5588663f723c" />  
+<img width="861" height="644" alt="image" src="https://github.com/user-attachments/assets/def629f4-5d9b-44a1-a8c8-be21f259be0a" />  
+
+# Задание 6
+
+
+
+
+
+
+
 
 
 
