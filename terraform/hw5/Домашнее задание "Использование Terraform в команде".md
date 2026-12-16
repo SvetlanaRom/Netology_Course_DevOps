@@ -80,6 +80,26 @@ checkov
 <img width="861" height="644" alt="image" src="https://github.com/user-attachments/assets/def629f4-5d9b-44a1-a8c8-be21f259be0a" />  
 
 # Задание 6
+Создание инфраструктуры через TeamCity  
+<img width="1013" height="483" alt="image" src="https://github.com/user-attachments/assets/95b4a97d-8096-47fa-a5e0-4e21b7d67f4e" />  
+<img width="1363" height="83" alt="image" src="https://github.com/user-attachments/assets/c5df92a8-90d5-4a11-8ff0-8021d176e52e" />  
+
+Триггер для автоматического изменения инфраструктуры при изменении репозитория  
+<img width="1156" height="247" alt="image" src="https://github.com/user-attachments/assets/25c2d904-fe4c-4179-8912-9cccd009462d" />  
+  
+Полученная инфраструктура  
+<img width="1557" height="481" alt="image" src="https://github.com/user-attachments/assets/bb2ccf07-1b87-4845-9066-db149ad54801" />  
+<img width="1389" height="844" alt="image" src="https://github.com/user-attachments/assets/51f69dd6-287d-45b4-b68c-6eb8e31f6637" />  
+
+Удаление инфраструктуры  
+<img width="1394" height="518" alt="image" src="https://github.com/user-attachments/assets/ecd438d7-de12-4170-83e6-2df047fe3589" />  
+Ручной запуск сборки  
+<img width="1431" height="1013" alt="image" src="https://github.com/user-attachments/assets/ac4bba3e-3b43-4cbc-9b2a-d5466c3a4eba" />  
+
+
+
+
+
 
 
 
