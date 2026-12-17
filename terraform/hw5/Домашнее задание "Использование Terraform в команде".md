@@ -101,7 +101,7 @@ checkov
 <img width="1431" height="1013" alt="image" src="https://github.com/user-attachments/assets/ac4bba3e-3b43-4cbc-9b2a-d5466c3a4eba" />  
 
 Ссылка на код, который применялся для создания инфраструктуры: https://github.com/SvetlanaRom/terraform_hw/tree/e6e01fcf075da44aa0b8678432d59fd569424b8e/05/src1  
-Но этот код применялся до выполнения задания 7, поэтому часть с s3 bucket там не применялась.  
+Но этот код применялся до выполнения задания 7, поэтому часть с s3 bucket там не применялась. Для того, чтобы у меня каждый build смотрел на один и тот же state, я для каждого build настроила общую рабочую директорию (Checkout directory) /opt/buildagent/work/terraform_shared.   
 
 # Задание 7
 ## Создание рутового модуля s3
