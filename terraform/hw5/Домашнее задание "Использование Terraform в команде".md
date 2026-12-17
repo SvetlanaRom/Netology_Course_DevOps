@@ -125,7 +125,7 @@ checkov
 Добавила создание сервисного аккаунта  
 <img width="953" height="484" alt="image" src="https://github.com/user-attachments/assets/01827026-3532-4f21-adfc-c0c362ec5017" />  
 
-## Запуск этого можуля
+## Запуск этого модуля
 Выходные значения после запуска  
 <img width="822" height="655" alt="image" src="https://github.com/user-attachments/assets/ebb007b5-f21c-4e30-91ed-7e0021da205a" />  
 
