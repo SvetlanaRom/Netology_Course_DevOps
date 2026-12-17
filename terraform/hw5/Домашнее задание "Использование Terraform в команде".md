@@ -145,7 +145,7 @@ checkov
 <img width="1553" height="706" alt="image" src="https://github.com/user-attachments/assets/9a030f96-887c-43c6-b450-2f97f812c1a6" />
 
 ## Ссылки
-Ссылка на код с root модулей s3: https://github.com/SvetlanaRom/terraform_hw/tree/e6e01fcf075da44aa0b8678432d59fd569424b8e/05/src1  
+Ссылка на код с root модулем s3: https://github.com/SvetlanaRom/terraform_hw/tree/e6e01fcf075da44aa0b8678432d59fd569424b8e/05/src1  
 Ссылка на весь код для дз: https://github.com/SvetlanaRom/terraform_hw/tree/e6e01fcf075da44aa0b8678432d59fd569424b8e/05  
 
 
