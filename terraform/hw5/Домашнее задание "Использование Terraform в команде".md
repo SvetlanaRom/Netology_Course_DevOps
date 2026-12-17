@@ -70,6 +70,8 @@ checkov
 <img width="1125" height="592" alt="image" src="https://github.com/user-attachments/assets/7ecbc5bf-2b4d-4444-b661-07c1b997d9e5" />  
 <img width="861" height="677" alt="image" src="https://github.com/user-attachments/assets/e94b881c-10c2-48cc-9a2f-f41277b9a5bc" />
 
+Ссылка на код с переменными: https://github.com/SvetlanaRom/terraform_hw/blob/e6e01fcf075da44aa0b8678432d59fd569424b8e/05/src1/variables.tf 
+
 # Задание 5
 Верные значения  
 <img width="1332" height="782" alt="image" src="https://github.com/user-attachments/assets/1ceefcd0-a01a-460a-b833-30fcb3da24c1" />  
@@ -78,6 +80,8 @@ checkov
 Неверные значения  
 <img width="1322" height="780" alt="image" src="https://github.com/user-attachments/assets/8ace24d5-80ca-439b-951d-5588663f723c" />  
 <img width="861" height="644" alt="image" src="https://github.com/user-attachments/assets/def629f4-5d9b-44a1-a8c8-be21f259be0a" />  
+
+Ссылка на код с переменными: https://github.com/SvetlanaRom/terraform_hw/blob/e6e01fcf075da44aa0b8678432d59fd569424b8e/05/src1/variables.tf 
 
 # Задание 6
 Создание инфраструктуры через TeamCity  
@@ -95,6 +99,61 @@ checkov
 <img width="1394" height="518" alt="image" src="https://github.com/user-attachments/assets/ecd438d7-de12-4170-83e6-2df047fe3589" />  
 Ручной запуск сборки  
 <img width="1431" height="1013" alt="image" src="https://github.com/user-attachments/assets/ac4bba3e-3b43-4cbc-9b2a-d5466c3a4eba" />  
+
+Ссылка на код, который применялся для создания инфраструктуры: https://github.com/SvetlanaRom/terraform_hw/tree/e6e01fcf075da44aa0b8678432d59fd569424b8e/05/src1  
+Но этот код применялся до выполнения задания 7, поэтому часть с s3 bucket там не применялась.  
+
+# Задание 7
+## Создание рутового модуля s3
+Для root модуля s3 я использовала предложенный нам ранее модуль s3, немного его дописав.  
+<img width="357" height="500" alt="image" src="https://github.com/user-attachments/assets/815bd009-3a59-4ad7-94e2-29a1aaa62edd" />  
+
+Добавила файл с секретными переменными personal.auto.tfvars.  
+
+Добавила провайдера.  
+<img width="557" height="376" alt="image" src="https://github.com/user-attachments/assets/6b19e4c1-a3dc-4292-be30-3db61a26aaf3" />  
+
+Добавила переменные.  
+<img width="1287" height="691" alt="image" src="https://github.com/user-attachments/assets/8b9a917c-b890-4cce-800d-6e284de5fcb6" />  
+
+Задала значения для переменных  
+<img width="578" height="270" alt="image" src="https://github.com/user-attachments/assets/2a64aef7-6c38-415b-98b6-99e9fdaa0610" />  
+
+Добавила выходные значения.  
+<img width="1213" height="1031" alt="image" src="https://github.com/user-attachments/assets/6a9b627d-a3b2-4771-b95c-44a6964593c1" />  
+
+Добавила создание сервисного аккаунта  
+<img width="953" height="484" alt="image" src="https://github.com/user-attachments/assets/01827026-3532-4f21-adfc-c0c362ec5017" />  
+
+## Запуск этого можуля
+Выходные значения после запуска  
+<img width="822" height="655" alt="image" src="https://github.com/user-attachments/assets/ebb007b5-f21c-4e30-91ed-7e0021da205a" />  
+
+Чтобы получить секрет выполнила команду  
+<img width="1113" height="27" alt="image" src="https://github.com/user-attachments/assets/8e2f2472-41a0-4ffb-84fc-5eee5fedbba4" />  
+
+Секреты указала в переменных окружения AWS_ACCESS_KEY_ID и AWS_SECRET_ACCESS_KEY.  
+
+## Изменение настроек основного проекта  
+<img width="960" height="548" alt="image" src="https://github.com/user-attachments/assets/de7b7fc6-02f0-485e-a5f0-f28c8ab64005" />
+
+## Запуск основного проекта  
+<img width="998" height="527" alt="image" src="https://github.com/user-attachments/assets/44a1d387-0c8a-4d3a-8b10-270ef849d70f" />  
+<img width="1071" height="381" alt="image" src="https://github.com/user-attachments/assets/a909fbc4-4ba2-42bb-acf5-6a6df915f5bb" />  
+
+## Bucket на яндексе
+<img width="1553" height="706" alt="image" src="https://github.com/user-attachments/assets/9a030f96-887c-43c6-b450-2f97f812c1a6" />
+
+## Ссылки
+Ссылка на код с root модулей s3: https://github.com/SvetlanaRom/terraform_hw/tree/e6e01fcf075da44aa0b8678432d59fd569424b8e/05/src1  
+Ссылка на весь код для дз: https://github.com/SvetlanaRom/terraform_hw/tree/e6e01fcf075da44aa0b8678432d59fd569424b8e/05  
+
+
+
+
+
+
+
 
 
 
